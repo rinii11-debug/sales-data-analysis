@@ -1,4 +1,3 @@
-# sales-data-analysis
 # Sales Data Analysis
 
 Cleaned a sample (made-up) sales dataset with Pandas and analysed monthly, product and city-wise sales.
